@@ -11,8 +11,9 @@ printf("Enter c value:");
 scanf("%d",&c);
 sum=a+b+c;
 printf("sum of %d,%d and %d is %d",a,b,c,sum);
-avg=sum/3;
+avg=sum/3.0;
 printf("avg value of %f",avg);
+    return 0;
 }
 
     
