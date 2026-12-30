@@ -2,9 +2,10 @@
 #include<math.h>
 int main()
 {
-int a,sq;
+int a;
+float sq;
 printf("Enter a value:");
 scanf("%d",&a);
 sq=sqrt(a);
-printf("square root is %d",sq);
+printf("square root is %f",sq);
 }
