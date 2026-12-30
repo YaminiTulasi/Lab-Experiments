@@ -5,5 +5,6 @@ int main()
     int age;
     printf("Enter your age:");
     scanf("%d",&age);
-    printf("You are %d years old",age);
+    printf("\n You are %d years old",age);
+    return 0;
 }    
